@@ -70,7 +70,7 @@ except ImportError as e:
 
 # ===== КОНФИГУРАЦИЯ =====
 # ЗАМЕНИТЕ ЭТИ ЗНАЧЕНИЯ НА СВОИ!
-BOT_TOKEN = "8306921144:AAEcWQyNO-rGjF7C7MoCh58tHp3FrbTK1G0"  # Получите у @BotFather
+BOT_TOKEN = "BOT_TOKEN"  # Получите у @BotFather
 ADMIN_IDS = [7294384957]  # Ваш Telegram ID (узнайте у @userinfobot)
 
 # ===== МОДЕЛИ ДАННЫХ =====
@@ -1218,3 +1218,4 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"\n\n❌ Непредвиденная ошибка: {e}")
         input("Нажмите Enter для выхода...")
+
